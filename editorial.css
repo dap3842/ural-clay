@@ -50,3 +50,11 @@ article > section > p:not(.intro) {font-family: Georgia, serif; font-size: 1.12e
   #chapter-4 {padding-inline:clamp(12px,4vw,24px)}
 }
 @media (prefers-reduced-motion:reduce) {html {scroll-behavior:auto}}
+
+.closing .sources {grid-column: 1 / -1; border-top: 1px solid #a77968; padding-top: 1.5em; margin-top: 1em}
+.closing .sources h3, .closing .sources h4 {color: #f3bc9b}
+.closing .sources h4 {margin-bottom: .35em}
+.closing .sources ul {margin-top: .35em; padding-left: 1.2em}
+.closing .sources li {margin-bottom: .35em}
+.closing .sources a {display: inline; min-height: 0; color: #f3bc9b; text-decoration: underline; text-underline-offset: .2em}
+.closing .sources .thanks {margin-top: 1.5em}
